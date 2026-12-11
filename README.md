@@ -9,6 +9,7 @@ Welcome to the official **Strive 2.0** notebook repository! Here you'll find tes
 | Notebook | Description | Platform | Link |
 | :--- | :--- | :--- | :--- |
 | **MiniMax H3 Ultra-Fast (2-Step / 3-Step)** | Generate HD Video + 32 kHz Stereo Audio (Text / Image / First-Last / Reference → Video) with **2-Step PDMD**, **3-Step TaoMate**, and **4-Step** LoRAs on free dual T4 GPUs | Kaggle (`GPU T4 x2`) | [Open on Kaggle](https://www.kaggle.com/code/strive30/minimax-h3-ultra-fast-strive-2-0) · [Download `.ipynb`](notebooks/strive2_minimax_h3_ultra_fast.ipynb) |
+| **Hinglish Voice Cloning Studio (Chatterbox)** | Clone any voice from a **5–15s sample** for **Hindi & Hinglish** YouTube voiceovers with auto-chunking & emotion/pacing control | Kaggle (`GPU T4`) | [Download `.ipynb`](notebooks/strive2_hinglish_voice_clone.ipynb) |
 
 ---
 
