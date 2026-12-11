@@ -1,0 +1,28 @@
+# ⚡ Strive 2.0 — AI & Kaggle Notebooks
+
+Welcome to the official **Strive 2.0** notebook repository! Here you'll find tested, fast, and free-tier-friendly **Kaggle** and **Colab** notebooks for AI video, audio, and creative workflows.
+
+---
+
+## 🎬 Available Notebooks
+
+| Notebook | Description | Platform | Link |
+| :--- | :--- | :--- | :--- |
+| **MiniMax H3 Ultra-Fast (2-Step / 3-Step)** | Generate HD Video + 32 kHz Stereo Audio (Text / Image / First-Last / Reference → Video) with **2-Step PDMD**, **3-Step TaoMate**, and **4-Step** LoRAs on free dual T4 GPUs | Kaggle (`GPU T4 x2`) | [Download `.ipynb`](notebooks/strive2_minimax_h3_ultra_fast.ipynb) |
+
+---
+
+## 🚀 How to Use on Kaggle (Free GPU T4 x2)
+
+1. Download the `.ipynb` file from the [`notebooks/`](notebooks/) folder (click the file → **Download raw file**).
+2. Go to [kaggle.com](https://www.kaggle.com/) → **Create → New Notebook**.
+3. Click **File → Import Notebook** and upload the `.ipynb` file.
+4. In the right sidebar under **Settings**:
+   - **Accelerator:** Select **`GPU T4 x2`**
+   - **Internet:** Turn **`ON`**
+5. Pick your `H3_VARIANT` in **Step 1** (`"pdmd_2step"` is fastest), then run **Step 1** and **Step 2**!
+
+---
+
+## 📺 Follow Strive 2.0
+- YouTube: *Strive 2.0* (Link coming soon)
