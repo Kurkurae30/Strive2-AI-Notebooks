@@ -6,17 +6,9 @@ Welcome to the official **Strive 2.0** notebook repository! Here you'll find tes
 
 ## 🎬 Available Notebooks
 
-| Notebook | Description | Platform |
-| :--- | :--- | :--- |
-| **MiniMax H3 Ultra-Fast (2-Step / 3-Step)** | Generate HD Video + 32 kHz Stereo Audio (Text / Image / First-Last / Reference → Video) with **2-Step PDMD**, **3-Step TaoMate**, and **4-Step** LoRAs on free dual T4 GPUs | Kaggle (`GPU T4 x2`) |
-
-<p align="center">
-  <a href="https://www.kaggle.com/code/strive30/minimax-h3-ultra-fast-strive-2-0"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" height="44" alt="Open in Kaggle" /></a>
-  &nbsp;&nbsp;
-  <a href="notebooks/strive2_minimax_h3_ultra_fast.ipynb"><img src="https://img.shields.io/badge/Download-.ipynb-ff6b1a?style=for-the-badge&logo=jupyter&logoColor=white" height="44" alt="Download .ipynb" /></a>
-  &nbsp;&nbsp;
-  <a href="https://youtu.be/XNRkaIGTlo0"><img src="https://img.shields.io/badge/Watch_on-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="44" alt="Watch on YouTube" /></a>
-</p>
+| Notebook | Description | Links |
+| :--- | :--- | :---: |
+| **MiniMax H3 Ultra-Fast (2-Step / 3-Step)** | Generate HD Video + 32 kHz Stereo Audio (Text / Image / First-Last / Reference → Video) with **2-Step PDMD**, **3-Step TaoMate**, and **4-Step** LoRAs. Optimized for free **Kaggle GPU T4 x2**. | <a href="https://www.kaggle.com/code/strive30/minimax-h3-ultra-fast-strive-2-0"><img src="assets/badges/open_kaggle.svg" width="185" alt="Open in Kaggle" /></a><br/><a href="notebooks/strive2_minimax_h3_ultra_fast.ipynb"><img src="assets/badges/download_ipynb.svg" width="185" alt="Download .ipynb" /></a><br/><a href="https://youtu.be/XNRkaIGTlo0"><img src="assets/badges/watch_youtube.svg" width="185" alt="Watch Tutorial" /></a> |
 
 ---
 

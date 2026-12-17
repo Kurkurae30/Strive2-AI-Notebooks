@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="200" height="44" viewBox="0 0 200 44">
+  <defs>
+    <linearGradient id="dl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="198" height="42" rx="10" fill="url(#dl)" stroke="#fdba74" stroke-width="1"/>
+  <rect x="10" y="9" width="26" height="26" rx="6" fill="#ffffff"/>
+  <path d="M23 14 v11 M18 21 l5 5 l5-5 M17 29 h12" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#ffedd5" letter-spacing="0.6">DOWNLOAD</text>
+  <text x="46" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">Notebook (.ipynb)</text>
+</svg>
