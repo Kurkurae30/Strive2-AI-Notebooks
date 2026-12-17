@@ -25,4 +25,5 @@ Welcome to the official **Strive 2.0** notebook repository! Here you'll find tes
 ---
 
 ## 📺 Follow Strive 2.0
-- YouTube: [**Strive 2.0** (`@Strive2.0official`)](https://www.youtube.com/@Strive2.0official)
+- YouTube Channel: [**Strive 2.0** (`@Strive2.0official`)](https://www.youtube.com/@Strive2.0official)
+- MiniMax H3 Full Tutorial Video: [Watch on YouTube](https://youtu.be/XNRkaIGTlo0)
