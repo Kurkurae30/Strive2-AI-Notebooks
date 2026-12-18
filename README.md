@@ -8,7 +8,7 @@ Welcome to the official **Strive 2.0** notebook repository! Here you'll find tes
 
 | Notebook | Description | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Links&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :--- | :--- | :---: |
-| **MiniMax H3 Ultra-Fast (2-Step / 3-Step)** | Generate HD Video + 32 kHz Stereo Audio (Text / Image / First-Last / Reference → Video) with **2-Step PDMD**, **3-Step TaoMate**, and **4-Step** LoRAs. Optimized for free **Kaggle GPU T4 x2**. | <a href="https://www.kaggle.com/code/strive30/minimax-h3-ultra-fast-strive-2-0"><img src="assets/badges/open_kaggle.svg" width="200" alt="Open in Kaggle" /></a><br/><br/><a href="notebooks/strive2_minimax_h3_ultra_fast.ipynb"><img src="assets/badges/download_ipynb.svg" width="200" alt="Download .ipynb" /></a><br/><br/><a href="https://youtu.be/XNRkaIGTlo0"><img src="assets/badges/watch_youtube.svg" width="200" alt="Watch Tutorial" /></a> |
+| **MiniMax H3 Ultra-Fast (2-Step / 3-Step)** | Generate HD Video + 32 kHz Stereo Audio (Text / Image / First-Last / Reference → Video) with **2-Step PDMD**, **3-Step TaoMate**, and **4-Step** LoRAs. Optimized for free **Kaggle GPU T4 x2**. | <a href="https://www.kaggle.com/code/ashishkumar3007/minimax-h3-ultra-fast-strive-2-0-c044ba"><img src="assets/badges/open_kaggle.svg" width="200" alt="Open in Kaggle" /></a><br/><br/><a href="notebooks/strive2_minimax_h3_ultra_fast.ipynb"><img src="assets/badges/download_ipynb.svg" width="200" alt="Download .ipynb" /></a><br/><br/><a href="https://youtu.be/XNRkaIGTlo0"><img src="assets/badges/watch_youtube.svg" width="200" alt="Watch Tutorial" /></a> |
 
 ---
 
