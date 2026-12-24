@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="200" height="54" viewBox="0 0 200 54">
+  <defs>
+    <linearGradient id="yts" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="198" height="52" rx="12" fill="url(#yts)" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="12" y="14" width="34" height="26" rx="7" fill="#6b7280"/>
+  <polygon points="25,20 25,34 35,27" fill="#ffffff"/>
+  <text x="54" y="21" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9ca3af" letter-spacing="0.8">YOUTUBE</text>
+  <text x="54" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#e5e7eb">Coming Soon</text>
+</svg>
