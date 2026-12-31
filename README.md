@@ -25,7 +25,18 @@ Welcome to the official **Strive 2.0** notebook repository! Here you'll find tes
 
 ---
 
+## 🛠️ 1-Click OpenCode Easy Setup Tool (Windows)
+
+Add **Qwen4 35B-A3B Uncensored** (Inferway API), **Meta Muse Glimmer 1.5 30B** (Kaggle `/v1`), or **any custom OpenAI `/v1` API** to OpenCode Desktop without manually editing JSON!
+
+- Folder: [`opencode-easy-setup/`](opencode-easy-setup/) (download **`setup_opencode.bat`**, **`setup_opencode.ps1`**, and **`README_SETUP.md`** into the same folder)
+- Double-click **`setup_opencode.bat`** → Safe Merge Mode with automatic timestamped backup!
+- Full Tutorial (Video #3): [Watch on YouTube](https://youtu.be/IFKdhLgCK-4)
+
+---
+
 ## 📺 Follow Strive 2.0
 - YouTube Channel: [**Strive 2.0** (`@Strive2.0official`)](https://www.youtube.com/@Strive2.0official)
 - MiniMax H3 Full Tutorial Video: [Watch on YouTube](https://youtu.be/XNRkaIGTlo0)
 - Muse Glimmer 1.5 (30B Uncensored) Full Tutorial: [Watch on YouTube](https://youtu.be/lyoLWPKKIwM)
+- OpenCode Free Unlimited (2 Uncensored Models): [Watch on YouTube](https://youtu.be/IFKdhLgCK-4)
